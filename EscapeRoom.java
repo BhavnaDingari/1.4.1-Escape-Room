@@ -60,13 +60,13 @@ public class EscapeRoom
       String input = UserInput.getValidInput(validCommands);
 
 	    /* process user commands*/
-      if (input.equals("quit")){
+      if (input.equals("quit") || input.equals("q")){
         play = false;
         System.out.println("Thank you for playing!");
       }
-      /* uncomment when user quits */
-      // play = false;
-    }
+	    else if (input.equals("help") || input.equals("?")){
+		    System.out.println(validCommands);
+      }
 
     score += game.endGame();
 
@@ -74,5 +74,3 @@ public class EscapeRoom
     System.out.println("steps=" + game.getSteps());
   }
 }
-
-        
