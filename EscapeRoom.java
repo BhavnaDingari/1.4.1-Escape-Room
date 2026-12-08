@@ -6,6 +6,7 @@
 * Copyright(c) 2019 PLTW to present. All rights reserved
 */
 import java.util.Scanner;
+import java.util.Arrays;
 
 /**
  * Create an escape room game where the player must navigate
@@ -65,12 +66,28 @@ public class EscapeRoom
         System.out.println("Thank you for playing!");
       }
 	    else if (input.equals("help") || input.equals("?")){
-		    System.out.println(validCommands);
+		    System.out.println("Commands: " + Arrays.toString(validCommands));
       }
-
+      else if (input.equals("up") || input.equals("u")){
+        //py += m;
+        game.movePlayer(0, m);
+      }
+      else if (input.equals("down") || input.equals("d")){
+        //py -= m;
+        game.movePlayer(0, -m);
+      }
+      else if (input.equals("left") || input.equals("l")){
+        //px -= m;
+        game.movePlayer(-m, 0);
+      }
+      else if (input.equals("right") || input.equals("r")){
+        //px += m;
+        game.movePlayer(m, 0);
+      }
     score += game.endGame();
 
     System.out.println("score=" + score);
     System.out.println("steps=" + game.getSteps());
   }
+}
 }
