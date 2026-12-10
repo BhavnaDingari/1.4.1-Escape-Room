@@ -82,11 +82,23 @@ public class EscapeRoom
       else if (input.equals("right") || input.equals("r")){
         dx = m
       }
+	  else if (input.equals("jumpup") || input.equals("ju")){
+        dy = -2*m;
+      }
+      else if (input.equals("jumpdown") || input.equals("jd")){
+        dy = 2*m;
+      }
+      else if (input.equals("jumpleft") || input.equals("jl")){
+        dx = -2*m;
+      }
+      else if (input.equals("jumpright") || input.equals("jr")){
+        dx = 2*m;
+      }
 
-		if (dx!=0 || dy!=0){
-        score += game.movePlayer(dx, dy);
+	  if (dx!=0 || dy!=0){
+      	score += game.movePlayer(dx, dy);
         score++;
-		}
+	  }
 		
     score += game.endGame();
 
