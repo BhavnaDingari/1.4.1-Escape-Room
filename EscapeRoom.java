@@ -67,8 +67,11 @@ public class EscapeRoom
         play = false;
         System.out.println("Thank you for playing!");
       }
-	    else if (input.equals("help") || input.equals("?")){
-		    System.out.println("Commands: " + "right/r, left/l, down/d, up/u, jumpup/ju, jumpdown/jd, jumpright/jr, jumpleft/jl, pickup/p, quit/q, help/?");
+	  else if (input.equals("help") || input.equals("?")){
+		System.out.println("Commands: " + "right/r, left/l, down/d, up/u, jumpup/ju, jumpdown/jd, jumpright/jr, jumpleft/jl, pickup/p, quit/q, help/?");
+      }
+	  else if (input.equals("pickup") || input.equals("p")){
+        score += game.pickupPrize();
       }
       else if (input.equals("up") || input.equals("u")){
         dy = -m;
