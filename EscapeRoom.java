@@ -101,6 +101,9 @@ public class EscapeRoom
 	  if (dx!=0 || dy!=0){
       	score += game.movePlayer(dx, dy);
         score++;
+		if (game.isTrap(dx, dy)){
+          score += game.springTrap(dx, dy);
+        }
 	  }
 		
     score += game.endGame();
