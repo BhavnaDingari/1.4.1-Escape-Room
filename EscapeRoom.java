@@ -56,6 +56,8 @@ public class EscapeRoom
  
     // set up game
     boolean play = true;
+    int prizeCount = 0;
+
     while (play)
     {
 
@@ -63,6 +65,7 @@ public class EscapeRoom
       int dx = 0;
       int dy = 0;
       int trapCount = 0;
+
       // get user command and validate
       System.out.print("Enter command:");
       String input = UserInput.getValidInput(validCommands);
@@ -78,6 +81,7 @@ public class EscapeRoom
       }
       else if (input.equals("pickup") || input.equals("p")){
         score += game.pickupPrize();
+        prizeCount += 1;
       }
       else if (input.equals("up") || input.equals("u")){
         dy = -m;
@@ -103,7 +107,7 @@ public class EscapeRoom
       else if (input.equals("jumpright") || input.equals("jr")){
         dx = 2*m;
       }
-      else if (input.equals("trap") || input.equals("t")) {
+      else if (input.equals("trap") || input.equals("t")){
         if (game.isTrap(dx-m, dy)){ //left
           trapCount += 1;
         }
@@ -119,10 +123,6 @@ public class EscapeRoom
         System.out.println("There are " + trapCount + " trap(s) around you. Be careful!");
       }
       
-
-
-
-
       if (dx!=0 || dy!=0){
         score += game.movePlayer(dx, dy);
         score++;
@@ -133,17 +133,17 @@ public class EscapeRoom
         }
       }
 
+      if (game.generatedPrizesCount == prizeCount){
+        System.out.println("You collected all of the coins! You won!");
+        //score += game.endGame();
+
+        System.out.println("score=" + score);
+        System.out.println("steps=" + game.getSteps());
+        play = false;
+      }
 
       System.out.println("Score: " + score);
-
-
     }
-   
-    score += game.endGame();
-
-
-    System.out.println("score=" + score);
-    System.out.println("steps=" + game.getSteps());
  
 }
 }
