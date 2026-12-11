@@ -492,7 +492,7 @@ public class GameGUI extends JComponent
   private int playerAtEnd() 
   {
     int score;
-
+    
     double px = playerLoc.getX();
     if (px > (WIDTH - 2*SPACE_SIZE))
     {
