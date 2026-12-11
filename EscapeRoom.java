@@ -77,7 +77,7 @@ public class EscapeRoom
         System.out.println("Thank you for playing!");
       }
       else if (input.equals("help") || input.equals("?")){
-        System.out.println("Commands: " + "right/r, left/l, down/d, up/u, jumpup/ju, jumpdown/jd, jumpright/jr, jumpleft/jl, pickup/p, quit/q, help/?, trap/t");
+        System.out.println("Commands: " + "right/r, left/l, down/d, up/u, jumpup/ju, jumpdown/jd, jumpright/jr, jumpleft/jl, pickup/p, quit/q, help/?, trap/t, replay" );
       }
       else if (input.equals("pickup") || input.equals("p")){
         score += game.pickupPrize();
@@ -136,13 +136,12 @@ public class EscapeRoom
       if (game.generatedPrizesCount == prizeCount){
         System.out.println("You collected all of the coins! You won!");
         //score += game.endGame();
-
-        System.out.println("score=" + score);
-        System.out.println("steps=" + game.getSteps());
-        play = false;
+        play=false;
+        
       }
 
       System.out.println("Score: " + score);
+      System.out.println("Steps: " + game.getSteps());
     }
  
 }
