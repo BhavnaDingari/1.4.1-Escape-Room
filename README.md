@@ -1,7 +1,7 @@
 # 1.4.1-Escape-Room
 
 Link to backlog:
-[https://docs.google.com/document/d/1Y5mPnTR7KWM-yPk97xyYAnKBSAdKw8nYuW1fib8_-ng/edit?usp=sharing]([url](https://docs.google.com/document/d/1Y5mPnTR7KWM-yPk97xyYAnKBSAdKw8nYuW1fib8_-ng/edit?usp=sharing))
+([url](https://docs.google.com/document/d/1Y5mPnTR7KWM-yPk97xyYAnKBSAdKw8nYuW1fib8_-ng/edit?usp=sharing))
 
 Code Screenshots
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/fd96885d-dea2-47a3-8cea-844f1d2a7005" />
